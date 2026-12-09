@@ -1,5 +1,14 @@
 const tutorials = [
   {
+    href: "https://food-ordering-app-liard-three.vercel.app/",
+    title: "Project 1: Food Ordering App",
+    description: "Create restaurants, add food, order",
+    shortDescription:
+      "Create restaurants, add food, order, upload images of dishes, top dishes, admin status",
+    imageUrl: "/images/food.jpg",
+    alt: "WesleyTech Shop",
+  },
+  {
     href: "https://grocery-ecommerce-blush.vercel.app/",
     title: "Project 1: AI Groceries Cart",
     description: "AI Grocery cart, with admin functionality",
