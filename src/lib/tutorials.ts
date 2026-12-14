@@ -1,5 +1,13 @@
 const tutorials = [
   {
+    href: "https://cv-ebon-xi-14.vercel.app/",
+    title: "Project 1: CV",
+    description: "Modern CV",
+    shortDescription: "Modern CV",
+    imageUrl: "/images/cvme.jpg",
+    alt: "WesleyTech Shop",
+  },
+  {
     href: "https://food-ordering-app-liard-three.vercel.app/",
     title: "Project 1: Food Ordering App",
     description: "Create restaurants, add food, order",
