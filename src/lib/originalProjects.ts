@@ -11,7 +11,7 @@ export type OriginalProject = {
 // /original-projects page's project grid.
 const originalProjects: OriginalProject[] = [
   {
-    href: "https://ai-song-writer.vercel.app/",
+    href: "https://ai-music-beta.vercel.app/",
     title: "Project 20: Song Writer AI generate chords, lyrics and a melody",
     description:
       "Song Writer AI generate chords, lyrics and a melody, print to PDF and download the midi if wanted.",
