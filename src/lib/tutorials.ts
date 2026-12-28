@@ -1,5 +1,13 @@
 const tutorials = [
   {
+    href: "https://airbnb-mocha-eight.vercel.app/",
+    title: "Project 1: Airbnb",
+    description: "AirBnB",
+    shortDescription: "AirBnb",
+    imageUrl: "/images/airbnb.jpg",
+    alt: "WesleyTech Shop",
+  },
+  {
     href: "https://cv-ebon-xi-14.vercel.app/",
     title: "Project 1: CV",
     description: "Modern CV",
